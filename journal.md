@@ -29,13 +29,13 @@
 - **Хэрхэн шийдсэн:** Хичээлийн жишээ болон `hint()`/`solution()` тайлбарыг нягтлан уншиж, кодоо нэг мөрөөр шалган алдааг нь засаад, бүх нүдийг эхнээс нь дахин ажиллуулан хувилбараа амжилттай хадгалсан.
 - **AI хэрэгсэл ашигласан эсэх:** Ойлгомжгүй зарим ойлголт болон алдааг тайлбарлуулах, кодын логикоо шалгах, мөн өдрийн тэмдэглэлийн (`journal.md`) бичвэрийг цэгцлэхэд ашигласан.
 
-2026-12-26, 27
-Зарцуулсан цаг: 5.5 цаг
-Хийсэн зүйл: Kaggle Learn-ийн "Pandas" (https://www.kaggle.com/learn/pandas) курсыг дуусгаж, гэрчилгээ авсан. Бүх 6 дасгалын (Creating, Reading and Writing; Indexing, Selecting & Assigning; Summary Functions and Maps; Grouping and Sorting; Data Types and Missing Values; Renaming and Combining) кодыг ажиллуулж, Version хувилбаруудыг хадгалсан.
-Гацсан зүйл:
+## 2026-12-26, 27
+- **Зарцуулсан цаг:** 5.5 цаг
+- **Хийсэн зүйл:** Kaggle Learn-ийн "Pandas" (https://www.kaggle.com/learn/pandas) курсыг дуусгаж, гэрчилгээ авсан. Бүх 6 дасгалын (Creating, Reading and Writing; Indexing, Selecting & Assigning; Summary Functions and Maps; Grouping and Sorting; Data Types and Missing Values; Renaming and Combining) кодыг ажиллуулж, Version хувилбаруудыг хадгалсан.
+- **Гацсан зүйл:**
 - Summary Functions and Maps: `descriptor_counts`-т өгүүлбэр дотроос "tropical", "fruity" үгсийн давтамжийг тоолох болон `star_ratings`-т Канад улсын хувьд тусгай нөхцөл (3 од) оруулж `apply(axis='columns')`-ээр мөр бүрээр бодох.
 - Grouping and Sorting: `groupby()`-ийн дараа `agg(['min', 'max'])`, олон баганаар эрэмбэлэх (`sort_values(by=['min', 'max'], ascending=False)`), мөн `country` болон `variety`-ийн хослолын тоог зөв гаргах.
 - Data Types and Missing Values: `isnull().sum()`-ээр дутуу утга тоолох болон `fillna('Unknown')`-ийн дараа `value_counts()`-ийн эрэмбийг тааруулах.
 - Renaming and Combining: `rename_axis('wines', axis='rows')` ашиглах, `concat()`-оор хүснэгт нэгтгэх, мөн `MeetID`-ийг индекс болгож `join()` хийх үеийн session/version ажиллагаа.
-Хэрхэн шийдсэн: Дасгал бүрийн шалгах (`q*.check()`) нөхцөлд тааруулж индекс, `loc`/`iloc`, `groupby`, `fillna`, `join` зэрэг функцүүдийн параметрүүдийг засаж, notebook-уудыг Save & Run All горимоор ажиллуулж баталгаажуулсан.
-AI хэрэгсэл ашигласан эсэх: Дасгалуудад хариулахад гаргасан алдааг тодорхойлох, засах, pandas-ийн функцүүдийн зөв хэрэглээ болон тайлангийн бүтцийг цэгцлэхэд ашигласан.
+- **Хэрхэн шийдсэн:** Дасгал бүрийн шалгах (`q*.check()`) нөхцөлд тааруулж индекс, `loc`/`iloc`, `groupby`, `fillna`, `join` зэрэг функцүүдийн параметрүүдийг засаж, notebook-уудыг Save & Run All горимоор ажиллуулж баталгаажуулсан.
+- **AI хэрэгсэл ашигласан эсэх:** Дасгалуудад хариулахад гаргасан алдааг тодорхойлох, засах, pandas-ийн функцүүдийн зөв хэрэглээ болон тайлангийн бүтцийг цэгцлэхэд ашигласан.
